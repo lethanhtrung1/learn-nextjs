@@ -1,0 +1,12 @@
+D:\Projects\NextJs\server\Rexsport.Domain\bin\Debug\net8.0\Rexsport.Domain.deps.json
+D:\Projects\NextJs\server\Rexsport.Domain\bin\Debug\net8.0\Rexsport.Domain.dll
+D:\Projects\NextJs\server\Rexsport.Domain\bin\Debug\net8.0\Rexsport.Domain.pdb
+D:\Projects\NextJs\server\Rexsport.Domain\obj\Debug\net8.0\Rexsport.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\NextJs\server\Rexsport.Domain\obj\Debug\net8.0\Rexsport.Domain.AssemblyInfoInputs.cache
+D:\Projects\NextJs\server\Rexsport.Domain\obj\Debug\net8.0\Rexsport.Domain.AssemblyInfo.cs
+D:\Projects\NextJs\server\Rexsport.Domain\obj\Debug\net8.0\Rexsport.Domain.csproj.CoreCompileInputs.cache
+D:\Projects\NextJs\server\Rexsport.Domain\obj\Debug\net8.0\Rexsport.Domain.dll
+D:\Projects\NextJs\server\Rexsport.Domain\obj\Debug\net8.0\refint\Rexsport.Domain.dll
+D:\Projects\NextJs\server\Rexsport.Domain\obj\Debug\net8.0\Rexsport.Domain.pdb
+D:\Projects\NextJs\server\Rexsport.Domain\obj\Debug\net8.0\ref\Rexsport.Domain.dll
+D:\Projects\NextJs\server\Rexsport.Domain\obj\Debug\net8.0\Rexsport.Domain.csproj.AssemblyReference.cache

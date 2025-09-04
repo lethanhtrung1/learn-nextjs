@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\NextJs\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A48E6BD-F723-4680-9BD5-366092C296E3}|Rexsport.Application\\Rexsport.Application.csproj|d:\\projects\\nextjs\\server\\rexsport.application\\services\\jwthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A48E6BD-F723-4680-9BD5-366092C296E3}|Rexsport.Application\\Rexsport.Application.csproj|solutionrelative:rexsport.application\\services\\jwthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A48E6BD-F723-4680-9BD5-366092C296E3}|Rexsport.Application\\Rexsport.Application.csproj|d:\\projects\\nextjs\\server\\rexsport.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A48E6BD-F723-4680-9BD5-366092C296E3}|Rexsport.Application\\Rexsport.Application.csproj|solutionrelative:rexsport.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A48E6BD-F723-4680-9BD5-366092C296E3}|Rexsport.Application\\Rexsport.Application.csproj|d:\\projects\\nextjs\\server\\rexsport.application\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A48E6BD-F723-4680-9BD5-366092C296E3}|Rexsport.Application\\Rexsport.Application.csproj|solutionrelative:rexsport.application\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A48E6BD-F723-4680-9BD5-366092C296E3}|Rexsport.Application\\Rexsport.Application.csproj|d:\\projects\\nextjs\\server\\rexsport.application\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A48E6BD-F723-4680-9BD5-366092C296E3}|Rexsport.Application\\Rexsport.Application.csproj|solutionrelative:rexsport.application\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF7C3597-8744-488C-989F-A6385F8888AB}|Rexsport.WebApi\\Rexsport.WebApi.csproj|d:\\projects\\nextjs\\server\\rexsport.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF7C3597-8744-488C-989F-A6385F8888AB}|Rexsport.WebApi\\Rexsport.WebApi.csproj|solutionrelative:rexsport.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Projects\\NextJs\\server\\Rexsport.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Rexsport.Application\\Services\\AuthService.cs",
+              "ToolTip": "D:\\Projects\\NextJs\\server\\Rexsport.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "Rexsport.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAA0wB0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:11:23.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\Projects\\NextJs\\server\\Rexsport.Application\\Interfaces\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Rexsport.Application\\Interfaces\\IOrderService.cs",
+              "ToolTip": "D:\\Projects\\NextJs\\server\\Rexsport.Application\\Interfaces\\IOrderService.cs",
+              "RelativeToolTip": "Rexsport.Application\\Interfaces\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T01:38:49.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JwtHandler.cs",
+              "DocumentMoniker": "D:\\Projects\\NextJs\\server\\Rexsport.Application\\Services\\JwtHandler.cs",
+              "RelativeDocumentMoniker": "Rexsport.Application\\Services\\JwtHandler.cs",
+              "ToolTip": "D:\\Projects\\NextJs\\server\\Rexsport.Application\\Services\\JwtHandler.cs",
+              "RelativeToolTip": "Rexsport.Application\\Services\\JwtHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T09:35:08.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\Projects\\NextJs\\server\\Rexsport.Application\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Rexsport.Application\\Services\\OrderService.cs",
+              "ToolTip": "D:\\Projects\\NextJs\\server\\Rexsport.Application\\Services\\OrderService.cs",
+              "RelativeToolTip": "Rexsport.Application\\Services\\OrderService.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAA6wKMAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T06:56:48.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Projects\\NextJs\\server\\Rexsport.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "Rexsport.WebApi\\Program.cs",
+              "ToolTip": "D:\\Projects\\NextJs\\server\\Rexsport.WebApi\\Program.cs",
+              "RelativeToolTip": "Rexsport.WebApi\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:11:28.196Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
